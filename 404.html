@@ -1,0 +1,7 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Đang mở trang</title>
+<script>
+// GitHub project Pages serves this file for direct navigation to React routes.
+const project = '/' + location.pathname.split('/')[1] + '/';
+const base = location.pathname.startsWith(project + 'admin/') ? project + 'admin/' : project;
+location.replace(base + '?__pages_route=' + encodeURIComponent(location.pathname + location.search + location.hash));
+</script><p>Đang mở trang…</p></html>

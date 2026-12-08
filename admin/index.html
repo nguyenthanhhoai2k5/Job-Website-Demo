@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/Job-Website-Demo/admin/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>admin</title>
+    <script>
+      const route = new URLSearchParams(location.search).get('__pages_route');
+      const base = '/Job-Website-Demo/admin/';
+      if (route && route.startsWith(base) && !route.startsWith('//')) history.replaceState(null, '', route);
+    </script>
+    <script type="module" crossorigin src="/Job-Website-Demo/admin/assets/index-D175dD7M.js"></script>
+    <link rel="stylesheet" crossorigin href="/Job-Website-Demo/admin/assets/index-Cd8fOXpn.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
